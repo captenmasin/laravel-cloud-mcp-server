@@ -1,0 +1,8 @@
+# Local-only overrides for `wrangler dev`. Copy to .dev.vars (do NOT commit it).
+#
+# The Worker is multi-tenant: the Laravel Cloud API token is NOT configured here.
+# Each caller supplies it per request as `Authorization: Bearer <laravel-cloud-token>`.
+#
+# Only these optional overrides are read from the environment:
+# LARAVEL_CLOUD_API_BASE_URL="https://cloud.laravel.com/api"
+# LARAVEL_CLOUD_USER_AGENT="laravel-cloud-mcp-server/1.0.0"
